@@ -2,7 +2,7 @@ Submission Header: Problem 1 - High-Precision Bond Pricing Engine
 Candidate Name: Aakash Yadav
 Institution & Roll Identifier: VIT Bhopal | 23BAI10153
 GitHub Repository Link: https://github.com/SOUL665/yubi-challenge-Aakash
-Target Commit Hash: [PENDING_FINAL_COMMIT]
+Target Commit Hash: 4af03149bf3f4cdd18d9997bf4d54e94a6b11c96
 
 ## 1. Problem Definition
 Institutional fixed-income desks require deterministic, sub-millisecond bond pricing that strictly adheres to market conventions without floating-point drift. The engine must generate exact cash-flow schedules, compute accrued interest across multiple day-count conventions (`30/360`, `ACT/360`, `ACT/365`, `ACT/ACT`), handle zero-coupon and negative-yield instruments, and quantify interest-rate sensitivity via Duration, DV01, and Price Elasticity of Demand.
